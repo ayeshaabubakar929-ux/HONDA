@@ -1,4 +1,4 @@
-// script.js - Skyport Interactive Logic
+// script.js - DS PORT Interactive Logic
 
 document.addEventListener('DOMContentLoaded', () => {
 
