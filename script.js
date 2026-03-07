@@ -1,10 +1,10 @@
-// script.js - DS PORT Interactive Logic
+// script.js - Fly Port Interactive Logic
 
 document.addEventListener('DOMContentLoaded', () => {
 
     // --- Sticky Navigation ---
     const navbar = document.querySelector('.navbar');
-    
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
@@ -17,13 +17,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
 
-    if(hamburger) {
+    if (hamburger) {
         hamburger.addEventListener('click', () => {
             navLinks.classList.toggle('active');
             // Toggle icon
             const icon = hamburger.querySelector('i');
-            if(icon) {
-                if(navLinks.classList.contains('active')) {
+            if (icon) {
+                if (navLinks.classList.contains('active')) {
                     icon.classList.remove('fa-bars');
                     icon.classList.add('fa-times');
                 } else {
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (navLinks && navLinks.classList.contains('active') && !e.target.closest('.navbar')) {
             navLinks.classList.remove('active');
             const icon = hamburger.querySelector('i');
-            if(icon) {
+            if (icon) {
                 icon.classList.remove('fa-times');
                 icon.classList.add('fa-bars');
             }
@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Show corresponding form
             const targetId = btn.getAttribute('data-target');
             const targetForm = document.getElementById(targetId);
-            if(targetForm) {
+            if (targetForm) {
                 targetForm.classList.add('active');
             }
         });
